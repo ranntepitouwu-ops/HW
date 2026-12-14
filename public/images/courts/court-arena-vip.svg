@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="1200" y2="750" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#18181b"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </linearGradient>
+    <linearGradient id="vipmat" x1="240" y1="180" x2="960" y2="640" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg4)"/>
+  <!-- Spectator stands silhouette -->
+  <rect x="70" y="90" width="1060" height="55" rx="8" fill="#27272a"/>
+  <rect x="110" y="110" width="980" height="16" rx="4" fill="#3f3f46"/>
+  <polygon points="190,185 1010,185 1100,665 100,665" fill="#111827" stroke="#10b981" stroke-opacity="0.4" stroke-width="3"/>
+  <polygon points="260,205 940,205 1020,635 180,635" fill="url(#vipmat)" stroke="#ffffff" stroke-width="5"/>
+  <line x1="296" y1="205" x2="225" y2="635" stroke="#ffffff" stroke-width="3"/>
+  <line x1="904" y1="205" x2="975" y2="635" stroke="#ffffff" stroke-width="3"/>
+  <line x1="250" y1="246" x2="950" y2="246" stroke="#ffffff" stroke-width="3"/>
+  <line x1="226" y1="352" x2="974" y2="352" stroke="#ffffff" stroke-width="3"/>
+  <line x1="206" y1="460" x2="994" y2="460" stroke="#ffffff" stroke-width="3"/>
+  <line x1="190" y1="585" x2="1010" y2="585" stroke="#ffffff" stroke-width="3"/>
+  <line x1="600" y1="205" x2="600" y2="352" stroke="#ffffff" stroke-width="3"/>
+  <line x1="600" y1="460" x2="600" y2="635" stroke="#ffffff" stroke-width="3"/>
+  <rect x="155" y="356" width="890" height="44" fill="#09090b" fill-opacity="0.45" stroke="#e4e4e7" stroke-width="2"/>
+  <line x1="155" y1="358" x2="1045" y2="358" stroke="#ffffff" stroke-width="5"/>
+  <rect x="44" y="32" width="214" height="36" rx="18" fill="#10b981" fill-opacity="0.2" stroke="#34d399" stroke-opacity="0.6"/>
+  <text x="151" y="55" text-anchor="middle" fill="#a7f3d0" font-family="system-ui, sans-serif" font-size="14" font-weight="700" letter-spacing="1">CHAMPIONSHIP SHOW COURT</text>
+</svg>

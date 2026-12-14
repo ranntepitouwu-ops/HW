@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1200" y2="750" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="140" y1="160" x2="1060" y2="660" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="50%" stop-color="#b45309"/>
+      <stop offset="100%" stop-color="#92400e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg2)"/>
+  <!-- Skylight beams -->
+  <polygon points="180,0 380,0 480,220 120,220" fill="#fef3c7" fill-opacity="0.06"/>
+  <polygon points="780,0 980,0 1080,220 720,220" fill="#fef3c7" fill-opacity="0.06"/>
+  <!-- Maple hardwood floor -->
+  <polygon points="180,170 1020,170 1120,670 80,670" fill="url(#wood)" stroke="#fde68a" stroke-opacity="0.3" stroke-width="3"/>
+  <!-- Court lines in crisp white -->
+  <polygon points="270,195 930,195 1015,635 185,635" fill="#15803d" fill-opacity="0.22" stroke="#ffffff" stroke-width="5"/>
+  <line x1="305" y1="195" x2="230" y2="635" stroke="#ffffff" stroke-width="3"/>
+  <line x1="895" y1="195" x2="970" y2="635" stroke="#ffffff" stroke-width="3"/>
+  <line x1="258" y1="240" x2="942" y2="240" stroke="#ffffff" stroke-width="3"/>
+  <line x1="234" y1="345" x2="966" y2="345" stroke="#ffffff" stroke-width="3"/>
+  <line x1="216" y1="455" x2="984" y2="455" stroke="#ffffff" stroke-width="3"/>
+  <line x1="198" y1="585" x2="1002" y2="585" stroke="#ffffff" stroke-width="3"/>
+  <line x1="600" y1="195" x2="600" y2="345" stroke="#ffffff" stroke-width="3"/>
+  <line x1="600" y1="455" x2="600" y2="635" stroke="#ffffff" stroke-width="3"/>
+  <!-- Net -->
+  <rect x="155" y="348" width="890" height="44" fill="#0f172a" fill-opacity="0.4" stroke="#e2e8f0" stroke-width="2"/>
+  <line x1="155" y1="350" x2="1045" y2="350" stroke="#ffffff" stroke-width="5"/>
+  <rect x="44" y="42" width="196" height="36" rx="18" fill="#f59e0b" fill-opacity="0.2" stroke="#fbbf24" stroke-opacity="0.5"/>
+  <text x="142" y="65" text-anchor="middle" fill="#fde68a" font-family="system-ui, sans-serif" font-size="14" font-weight="700" letter-spacing="1">SPRUNG MAPLE COURT</text>
+</svg>
